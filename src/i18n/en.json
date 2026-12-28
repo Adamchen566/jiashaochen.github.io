@@ -93,7 +93,7 @@
   "exp1Time": "2026 – present",
   "exp1_1": "Mianyu: Android client in React + Capacitor, server in Fastify + SQLite, hosted on Tencent Cloud, now at version 1.10",
   "exp1_2": "Product design, development, automated tests (118 checks), packaging and promo material, all done solo",
-  "exp1_3": "Lijie: user research and core-loop design finished, development under way",
+  "exp1_3": "Lijie: React + TypeScript + Capacitor, Android test build 1.0.1 with 590+ automated tests, not on stores yet",
   "exp2": "VCT Matches to iCal",
   "exp2Time": "2024 – present",
   "exp2_1": "Crawls Valorant match schedules from vlr.gg with Python into subscribable calendars, per region or per team",
